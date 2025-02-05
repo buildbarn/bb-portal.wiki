@@ -59,7 +59,9 @@ We can analyze data collected to provide trends.  Currently we provide a graph f
 | [recharts](https://recharts.org/en-US/) | A composable charting library built on React components |
 
 ##Architectural Diagram
+
 Below shows a diagram of a simple deployment in kubernetes
+
 ![bb-portal drawio](https://github.com/user-attachments/assets/84da59c7-9fd7-40d7-aa09-063394fb89fd)
 
 
