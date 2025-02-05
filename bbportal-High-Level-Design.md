@@ -58,6 +58,8 @@ We can analyze data collected to provide trends.  Currently we provide a graph f
 | [sqlite](https://www.sqlite.org/) | SQLite is a C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine. |
 | [recharts](https://recharts.org/en-US/) | A composable charting library built on React components |
 
+***
+
 ##Architectural Diagram
 
 Below shows a diagram of a simple deployment in kubernetes
