@@ -46,7 +46,7 @@ We can analyze data collected to provide trends.  Currently we provide a graph f
 ***
 
 
-## Key Components and technologies used in bb-portal
+## Key Components 
 | Component     | Description  |
 | ------------- | -------------|
 | [entgo.io](https://entgo.io/) | schema first entity framework ORM for go |
