@@ -16,7 +16,7 @@ GRPC server
 A grpc server running on port 8082 written in go that responds to events emitted by the bazel client. Events are formatted in the build event service protocol. These events are stored into a database.
 
 ### Database
-The database schema and access layers are managed via an ORM called the [entgo.io](http://entgo.io/) framework. At present the backend database implementation is is sql-lite.  There is also support for postgres as the backend
+The database schema and access layers are managed via an ORM called the [entgo.io](http://entgo.io/) framework. At present the backend database implementation is is sql-lite.  There is also support for postgres as the backend.  There is an auto-generated schema [here]https://github.com/buildbarn/bb-portal/blob/main/ent/gen/ent/schema-viz.html 
 
 ### Http Server
 There is an HTTP server running on port 8081 that responds to HTTP traffic and routes requests
