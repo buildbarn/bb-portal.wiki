@@ -1,4 +1,4 @@
-# Welcome to the bb-portal wiki!
+# HLD
 
 [bb-portal](https://github.com/buildbarn/bb-portal) is an open source project written in React and Go that can display Bazel build output in browsable, digestible fashion. The service consumes [Build Event Protocol](https://bazel.build/remote/bep) (BEP) data, from local files or as streamed via the [Build Event Service](https://bazel.build/remote/bep#build-event-service) protocol.
 
