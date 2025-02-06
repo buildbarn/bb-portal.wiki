@@ -28,7 +28,7 @@ To see more information about a particular invocation, click n the link to navig
 
 Invocations contain details about the client invocation including metrics, targets, tests and source control information, etc.  Invocations are the primary unit of interest in bbportal.
 
-## Browsing Invocations
+### Browsing Invocations
 
 You can view a list of invocations at the /bazel-invocations endpoint.  This view contains data about the user who launched the invocation (if provided), the Invocation ID.  The Start Time of the invocation, as well as its duration, color coded status, and any associated Build information (if available). 
 
