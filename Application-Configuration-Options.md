@@ -26,6 +26,8 @@ Presently you can configure the backend with a combination of command line flags
 
 ## Command line flags
 
+Command line flags allow you to pass some configuration options to the bbportal backend executable at run time.  If you're [deploying](https://github.com/buildbarn/bb-portal/wiki/Sample-Deployment#deploymentyml-file) in kube, you pass these as args to the container, or if you're debugging locally w/vscode, you might include them in your launch.json file.  You can also pass them...you know...on the command line...
+
 | Option | Purpose | Example | Default Value |
 | ------ | ------- | ------- | ------------- |
 | config-file | Path to load the jsonnet file |  `/app/config.jsonnet` | N/A |
