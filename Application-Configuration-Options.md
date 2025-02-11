@@ -16,3 +16,16 @@ The front end of the application can be customized using environment variables. 
 
 
 The easiest way to inject these into your frontend container is via a .env file, but you can always use other mechanisms to manage these.
+
+
+# Backend
+Presently you can configure the backend with a combination of command line flags and .jsonnet files.
+
+## Command line flags
+
+| Option | Purpose | Example | Default Value |
+| ------ | ------- | ------- | ------------- |
+| config-file | Path to load the jsonnet file |  `/app/config.jsonnet` | N/A |
+| datasource-driver | The datasource driver for your application | No |  sqlite3
+| datasource-url | database connection string | `postgresql://postgres_user:postgres_pass@bbportal.postgres.exampleco.io:5432/bbportal` | `file:buildportal.db?_journal=WAL&_fk=1` |
+| blob-archive-folder &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Where blobs will be stored on the disk | /data/blobs | ./blob-archive/ |
