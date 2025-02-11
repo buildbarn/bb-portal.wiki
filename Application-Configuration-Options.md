@@ -4,9 +4,9 @@ At present, there are a few ways you can customize the application.
 
 The front end of the application can be customized using environment variables.  Here is a table with a brief explanation of what the environment variables do.
 
-| ENVIRONMENT VARIABLE | Purpose &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Optional? | Example Value | 
+| ENVIRONMENT VARIABLE | Purpose  | Optional? | Example Value | 
 | ------------ | ------------| ----------|-------------|
-| `NEXT_PUBLIC_BES_BACKEND_URL` | This configures the http/https graphql API endpoint that the frontend will use to fetch data from | No |http://localhost:8081 |
+| `NEXT_PUBLIC_BES_BACKEND_URL` | This configures the http/https graphql API endpoint that the frontend will use to fetch data from &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | No |http://localhost:8081 |
 | `NEXT_PUBLIC_BES_GRPC_BACKEND_URL` | This configures the GRPC(s) endpoint that the frontend will use | No | grpc://localhost:8082 |
 | `NEXT_PUBLIC_BROWSER_URL` | A link to your buildbarn-browser component URL | Yes | https://build.exampleco.io |
 | `NEXT_PUBLIC_COMPANY_NAME` | The name displayed in the toolbar and on the main landing page for you company | Yes | "Example Co" |
