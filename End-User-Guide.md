@@ -12,7 +12,7 @@ The /builds route provides a searchable table of builds, indexed by ID and Build
 
 ![image](https://github.com/user-attachments/assets/aa1df721-f815-48a8-bf9f-c05e494cf373)
 
-> [!NOTE]
+> [!TIP]
 > There are many options for searching, filtering and sorting table data throughout the application.  Look for the helpful icons.
 
 You can search for a specific build by Build ID or by Build URL. Mostly you’ll probably want to search by the build URL, which in many cases will be the Pull Request URL
