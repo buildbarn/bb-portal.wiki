@@ -11,7 +11,7 @@ The front end of the application can be customized using environment variables.
 | `NEXT_PUBLIC_BROWSER_URL` | A link to your buildbarn-browser component URL | Yes | https://build.exampleco.io |
 | `NEXT_PUBLIC_COMPANY_NAME` | The name displayed in the toolbar and on the main landing page for you company | Yes | "Example Co" |
 | `NEXT_PUBLIC_COMPANY_SLACK_CHANNEL_NAME` | The name for the slack channel link to your internal slack channel | Yes | ExampleCoBuildTeamChannel |
-| `NEXT_PUBLIC_COMPANY_SLACK_CHANNEL_URL` | The URL to your slack channel | Yes | https://exampleco.enterprise.slack.com/archives/CXX | 
+| `NEXT_PUBLIC_COMPANY_SLACK_CHANNEL_URL` | The URL to your slack channel in a similar format to https://{slack_domain}.enterprise.slack.com/archives/C{channel_id} | Yes | https://exampleco.enterprise.slack.com/archives/CXX | 
 | `NEXT_PUBLIC_GITHUB_URL` | The URL to your Github instance | Yes | https://github.com |
 
 > [!NOTE]
