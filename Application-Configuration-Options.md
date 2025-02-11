@@ -29,3 +29,21 @@ Presently you can configure the backend with a combination of command line flags
 | datasource-driver | The datasource driver for your application | No |  sqlite3
 | datasource-url | database connection string | `postgresql://postgres_user:postgres_pass@bbportal.postgres.exampleco.io:5432/bbportal` | `file:buildportal.db?_journal=WAL&_fk=1` |
 | blob-archive-folder &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Where blobs will be stored on the disk | /data/blobs | ./blob-archive/ |
+
+## Jsonnet File
+You can also configure some options using a jsonnet file for things such as authentication, etc.
+
+### Example
+```jsonnet
+{
+  httpServers: [{
+    listenAddresses: [':8081'],
+    authenticationPolicy: { allow: {} },
+  }],
+  grpcServers: [{
+    listenAddresses: [':8082'],
+    authenticationPolicy: { allow: {} },
+    maximumReceivedMessageSizeBytes: 10*1024*1024
+  }],
+}
+```
