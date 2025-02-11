@@ -47,3 +47,8 @@ You can also configure some options using a jsonnet file for things such as auth
   }],
 }
 ```
+
+## Environment Variables
+Some backend configuration options come from environment variables provided at run time.  
+
+TBD
