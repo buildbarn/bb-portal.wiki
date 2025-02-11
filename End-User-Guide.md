@@ -68,11 +68,12 @@ At the top of each invocation beneath the standard site navigation breadcrumbs, 
 
 *  The Duration of the invocation if available
 
-*  The Profile button if available and configured
+*  The Profile button if available and if you've properly configured the [frontend](https://github.com/buildbarn/bb-portal/wiki/Application-Configuration-Options#frontend) with a `NEXT_PUBLIC_BROWSER_URL`
 
 ![image](https://github.com/user-attachments/assets/ee21b4cf-df2a-46d3-872b-6be98361e289)
 
-> **_INFO:_**  The Profile Button is how you can access the build profile data.
+> [!NOTE]
+> The Profile Button is how you can access the build profile data.
 
 ### Profile Button
 
