@@ -79,6 +79,9 @@ At the top of each invocation beneath the standard site navigation breadcrumbs, 
 
 You can use the profile button to download the raw profile data (typically a file named command.profile.gz). Clicking the button may prompt you to log in to buildbarn if authentication is conigured and if you’re not already authenticated.
 
+> [!IMPORTANT]
+> The profile button is only displayed if certain conditions are met.  Namely, you've configured the [frontend](https://github.com/buildbarn/bb-portal/wiki/Application-Configuration-Options#frontend) with a `NEXT_PUBLIC_BROWSER_URL` and the profile exists in your buildbarn cache
+
 #### View Profile Data Using Google Chrome
 
 Once you’ve downloaded the profile data to your local machine, you can open a chrome tracing tab by typing `chrome://tracing` into the browser bar of a google chrome window.
