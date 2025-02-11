@@ -36,7 +36,7 @@ Command line flags allow you to pass some configuration options to the bbportal 
 | blob-archive-folder | Where blobs will be stored on the disk | /data/blobs | ./blob-archive/ |
 
 ## Jsonnet File
-You can also configure some options using a jsonnet file for things such as authentication, etc.
+You can also configure some options for the bbportal backend using a jsonnet file.  This is for things such as authentication, etc.  I'm not going to document all of these.  You can refer to the buildbarn documentation.  Below is a simple sample.
 
 ### Example
 ```jsonnet
