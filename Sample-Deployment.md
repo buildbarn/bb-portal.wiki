@@ -274,11 +274,11 @@ configMapGenerator:
 images:
   # frontend
   - name: ghcr.io/buildbarn/bb-portal-frontend
-    newTag: 2c43d1c3c6a5d5bde814ebdbe22b65afc9f17a32 # pragma: allowlist secret
+    newTag: 94f72e8e190ca566a2fac54bff423c447b172c53 # pragma: allowlist secret
 
   # backend
   - name: ghcr.io/buildbarn/bb-portal-backend
-    newTag: 20241123T231641Z-2c43d1c # pragma: allowlist secret
+    newTag: 20250220T144241Z-94f72e8 # pragma: allowlist secret
 
 ```
 
